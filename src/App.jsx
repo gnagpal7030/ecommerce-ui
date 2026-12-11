@@ -1,12 +1,13 @@
-import { useState } from 'react'
 
 import './App.css'
+import AuthForm from './components/AuthForm.jsx'
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
-    <></>
+    <>
+      <AuthForm />
+    </>
   )
 }
 
